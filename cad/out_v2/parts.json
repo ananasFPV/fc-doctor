@@ -1,0 +1,163 @@
+{
+ "outer_mm": [
+  101.6,
+  34.6,
+  16.9
+ ],
+ "parts": [
+  {
+   "name": "board",
+   "color": "#2a2f7a",
+   "label": "Плата Espressif ESP32-S3-USB-OTG (готова)",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "printed": false
+  },
+  {
+   "name": "lcd",
+   "color": "#111418",
+   "label": "Екран 1.3\" IPS 240×240 (на платі)",
+   "explode": [
+    0,
+    0,
+    10
+   ],
+   "printed": false
+  },
+  {
+   "name": "buttons_smd",
+   "color": "#c8c8c8",
+   "label": "Кнопки OK / UP / DW / MENU (на платі)",
+   "explode": [
+    0,
+    0,
+    10
+   ],
+   "printed": false
+  },
+  {
+   "name": "usb_host",
+   "color": "#b8bcc2",
+   "label": "USB-A host: до польотника (ключ живлення 5 В з обмеженням струму)",
+   "explode": [
+    12,
+    0,
+    10
+   ],
+   "printed": false
+  },
+  {
+   "name": "usb_dev",
+   "color": "#b8bcc2",
+   "label": "USB-A штекер: зарядка / оновлення з ПК",
+   "explode": [
+    -12,
+    0,
+    10
+   ],
+   "printed": false
+  },
+  {
+   "name": "microusb",
+   "color": "#9aa0a6",
+   "label": "",
+   "explode": [
+    0,
+    0,
+    10
+   ],
+   "printed": false
+  },
+  {
+   "name": "sd",
+   "color": "#3a3a3a",
+   "label": "Слот microSD (на платі): прошивки й бекапи",
+   "explode": [
+    0,
+    0,
+    -8
+   ],
+   "printed": false
+  },
+  {
+   "name": "battery",
+   "color": "#c9ccd1",
+   "label": "LiPo 1S 603040 ≈700 мА·год",
+   "explode": [
+    0,
+    0,
+    -26
+   ],
+   "printed": false
+  },
+  {
+   "name": "ina219",
+   "color": "#7a1f3d",
+   "label": "Модуль INA219: струм польотника",
+   "explode": [
+    0,
+    0,
+    -26
+   ],
+   "printed": false
+  },
+  {
+   "name": "tray",
+   "color": "#2b2d31",
+   "label": "Нижній корпус PETG",
+   "explode": [
+    0,
+    0,
+    -48
+   ],
+   "printed": true
+  },
+  {
+   "name": "lid",
+   "color": "#ff6a13",
+   "label": "Кришка PETG з вікном екрана",
+   "explode": [
+    0,
+    0,
+    30
+   ],
+   "printed": true
+  },
+  {
+   "name": "caps",
+   "color": "#1b1b1b",
+   "label": "Ковпачки кнопок TPU (під рукавиці)",
+   "explode": [
+    0,
+    0,
+    20
+   ],
+   "printed": true
+  },
+  {
+   "name": "window",
+   "color": "#bfe3ff",
+   "label": "Захисне віконце (акрил 0.8 мм)",
+   "explode": [
+    0,
+    0,
+    40
+   ],
+   "printed": false
+  },
+  {
+   "name": "dev_cap",
+   "color": "#ff6a13",
+   "label": "Ковпачок штекера (від пилу)",
+   "explode": [
+    -30,
+    0,
+    0
+   ],
+   "printed": true
+  }
+ ]
+}

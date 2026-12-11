@@ -1,0 +1,5 @@
+dependencies:
+  idf: ">=5.2"
+  espressif/usb_host_cdc_acm: "^2"
+  lvgl/lvgl: "^9"
+  espressif/esp32_s3_usb_otg: "*"   # BSP for the ready-made board (v2): LCD, buttons, SD, host power switch

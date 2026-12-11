@@ -1,0 +1,4 @@
+out/
+__pycache__/
+firmware/build/
+firmware/test/test_all
